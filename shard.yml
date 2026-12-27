@@ -1,0 +1,10 @@
+name: ara4889
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Inclusive Fashion Curator — inclusive fashion curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4889, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4889:
+    main: src/main.cr
